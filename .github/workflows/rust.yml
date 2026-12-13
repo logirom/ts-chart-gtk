@@ -16,6 +16,10 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
+    - name: Install system dependency
+      run: |
+          sudo apt-get update
+          sudo apt install libgtk-4-dev
     - name: Build
       run: cargo build --verbose
     - name: Run tests

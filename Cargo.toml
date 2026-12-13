@@ -11,7 +11,7 @@ members = [
 
 [workspace.package]
 description = "A time-series charting widget for GTK4."
-version = "0.1.0"
+version = "0.1.1"
 repository = "https://github.com/logirom/ts-chart-gtk"
 license = "MIT"
 edition = "2024"

@@ -10,8 +10,6 @@ members = [
 ]
 
 [workspace.package]
-homepage = "https://github.com/logirom/ts-chart-gtk"
-authors = [""]
 version = "0.1.0"
 repository = "https://github.com/logirom/ts-chart-gtk"
 license = "MIT"

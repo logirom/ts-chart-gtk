@@ -1,10 +1,13 @@
 [package]
 name = "ts_chart"
-version = "0.1.0"
-edition = "2024"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
 
 [dependencies]
-cairo-rs = "0.21.5"
-gio = "0.21.5"
-gtk = { version = "0.10.3", package = "gtk4", features = ["v4_12"] }
-chrono = "0.4.44"
+cairo-rs.workspace = true
+gio.workspace = true
+gtk.workspace = true
+chrono.workspace = true

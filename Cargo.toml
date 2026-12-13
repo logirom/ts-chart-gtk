@@ -1,0 +1,25 @@
+[workspace]
+resolver = "3"
+
+default-members = [
+  "ts_chart",
+]
+
+members = [
+  "ts_chart",
+]
+
+[workspace.package]
+homepage = "https://github.com/logirom/ts-chart-gtk"
+authors = [""]
+version = "0.1.0"
+repository = "https://github.com/logirom/ts-chart-gtk"
+license = "MIT"
+edition = "2024"
+rust-version = "1.98"
+
+[workspace.dependencies]
+cairo-rs = "0.21.5"
+gio = "0.21.5"
+gtk = { version = "0.10.3", package = "gtk4", features = ["v4_12"] }
+chrono = "0.4.44"
